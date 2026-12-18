@@ -1,0 +1,68 @@
+<!DOCTYPE html>
+<html lang="zh-Hant-TW">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>秘密小窩｜OBSCURA (PROJECT)</title>
+  <link rel="stylesheet" href="./src/styles.css">
+  <script src="./src/main.js" defer></script>
+</head>
+
+<body>
+  <!-- 固定跑馬燈，重複的文字由 JavaScript 自動補齊 -->
+  <header class="ticker">
+    <div class="track" lang="en">
+      <span>Someone forgot to turn on the lights and called this place Obscura. We create what haunts us. Nothing is as it appears.</span>
+    </div>
+    <div class="progress" aria-hidden="true"></div>
+  </header>
+
+  <!-- 點擊固定的標誌回到第一屏 -->
+  <a class="brand" href="#home" aria-label="秘密小窩，回到首頁頂端">
+    <img src="./src/images/img_logo.png" width="103" height="96" alt="秘密小窩">
+    <span>(OFFICIAL_WEBSITE)</span>
+  </a>
+
+  <!-- 同一份選單，使用 CSS 切換電腦與手機的位置 -->
+  <div class="shade" aria-hidden="true"></div>
+  <nav aria-label="主要選單">
+    <button class="toggle" type="button" aria-label="開啟選單"
+            aria-controls="menu" aria-expanded="false"></button>
+    <div class="menu" id="menu" inert>
+      <img class="wire" src="./src/images/img_dec.png" alt="">
+      <a class="entry" href="#intro">[網站簡介] <small>(WEBSITE_INTRODUCTION)</small></a>
+      <!-- 尚未製作的分頁，先保留目的檔名 -->
+      <a class="entry" href="./projects.html">[企劃總覽] <small>(PROJECT_OVERVIEW)</small></a>
+      <div class="projects">
+        <a href="./dark-station.html">黑暗車站</a>
+        <a href="./xenophobia.html">XENOPHOBIA</a>
+        <a href="./black-sea.html">黑海紀元：永生之鑰</a>
+      </div>
+      <a class="entry" href="./merchandise.html">[週邊商品] <small>(MERCHANDISE_SHOWCASE)</small></a>
+    </div>
+  </nav>
+
+  <main>
+    <!-- 第一屏：原圖與字元畫共用同一個連結 -->
+    <section class="hero" id="home">
+      <a class="apple" href="#intro" aria-label="前往網站簡介">
+        <span class="fruit">
+          <img src="./src/images/img_apple.png" width="363" height="408" alt="">
+          <canvas aria-hidden="true"></canvas>
+        </span>
+        <span class="touch-label" aria-hidden="true">EAT</span>
+      </a>
+      <h1 aria-label="OBSCURA (PROJECT)">
+        <span class="word" aria-hidden="true">OBSCURA</span>
+        <span class="suffix" aria-hidden="true">(PROJECT)</span>
+      </h1>
+    </section>
+
+    <!-- 第二屏：之後在這裡補上團隊介紹 -->
+    <section id="intro" tabindex="-1">
+      <h2>網站簡介</h2>
+    </section>
+  </main>
+  <span class="cursor-square" aria-hidden="true" hidden></span>
+</body>
+</html>
